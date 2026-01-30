@@ -1,0 +1,13 @@
+django>=5.1
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
+django-filter
+django-cors-headers
+requests
+dj-database-url
+psycopg2-binary
+celery
+django-celery-beat
+python-json-logger
+sentry-sdk

@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+env/
+.tox/
+.mypy_cache/
+
+# Django
+staticfiles/
+media/
+
+# Celery
+celerybeat-schedule
+
+# Coverage
+.coverage
+htmlcov/
+
+# Node/Vite
+node_modules/
+frontend/dist/
+
+# Docker
+pgdata/
+caddy_data/
+caddy_config/
+
+# VSCode
+.vscode/
